@@ -1,0 +1,6 @@
+2 ¿Que es una WIKI?
+Una WIKI, es una sección del repositorio donde se pueden alogar documentación y escribir contenido, esta puede ser editada tanto de GitHub o localmente.
+3 Diferencia entre memoria estática y dinámica.
+En la memoria dinámica podemos reservar memoria y variar su tamaño  en tiempo de ejecución, y el encargado de liberar ese espacio es el programador.
+La memoria estática se crea al declarar variables como int, float, char, etc. Esta memoria no puede liberarse ni cambiarse.  
+LA memoria dinámica la usamos cuando no sabemos la cantidad de datos que ingresara el usuario. Mientras que la estática es cuando sabemos exactamente que datos se ingresaran.
